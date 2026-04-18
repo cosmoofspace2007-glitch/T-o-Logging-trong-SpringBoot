@@ -1,0 +1,23 @@
+# 1. Toan bo ung dung o muc INFO
+logging.level.root=INFO
+
+# 2. Hibernate / JPA o muc DEBUG (hien thi SQL)
+logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
+
+# 3. Package service o muc TRACE
+logging.level.com.medical.service=TRACE
+
+
+#Bai 3
+# Ghi log ra file
+logging.file.name=logs/patient_web_service.log
+
+# Kich thuoc toi da moi file
+logging.logback.rollingpolicy.max-file-size=2MB
+
+# Tong so ngay giu file nen
+logging.logback.rollingpolicy.max-history=7
+
+# Tu dong nen file cu thanh .gz
+logging.logback.rollingpolicy.file-name-pattern=logs/patient_web_service.%d{yyyy-MM-dd}.%i.log.gz
